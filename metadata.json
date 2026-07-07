@@ -1,0 +1,6 @@
+{
+  "name": "Spanish Armenian Reader",
+  "description": "An interactive Spanish reading and vocabulary learning application with Armenian translations, comprehension questions, and vocabulary flashcards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
